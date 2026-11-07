@@ -1,0 +1,12 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Build artifacts (if any local tests)
+*.o
+*.a
