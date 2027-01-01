@@ -17,7 +17,7 @@ This repo is a [Zephyr module](https://docs.zephyrproject.org/latest/develop/mod
 manifest:
   projects:
     - name: omi-cv1-bsp
-      url: <this-repo-url>
+      url: https://github.com/ANandFactory/omi-cv1-bsp.git
       revision: main
 ```
 
